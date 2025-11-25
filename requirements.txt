@@ -1,0 +1,21 @@
+# requirements.txt
+# AI Data Retrieval System - Dependencies
+
+# Core Data Processing
+pandas>=1.5.0
+numpy>=1.23.0
+openpyxl>=3.1.0  # For Excel support
+
+# Azure OpenAI Integration
+openai>=1.0.0
+azure-identity>=1.14.0
+
+# SQL Query Execution
+pandasql>=0.7.3
+
+# Web Interface
+streamlit>=1.28.0
+
+# Optional but Recommended
+python-dotenv>=1.0.0  # For environment variable management
+colorama>=0.4.6       # For colored terminal output
